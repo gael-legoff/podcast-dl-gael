@@ -88,6 +88,11 @@ sudo podcast-dl-gael.rss-skip-download https://latenightlinux.com/feeds/
 
 ### Revisions
 
+**2026-11-28**
+* New build to resolve CVE-2026-59846/CVE-2026-59848/USN-9187-1
+* yt-dlp has been updated to v2026.11.23
+* Deno has been updated to v2.9.8
+
 **2026-10-17**
 * New build to resolve USN-8913-1/USN-8926-1/USN-8932-1
 
