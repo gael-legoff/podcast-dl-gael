@@ -88,6 +88,10 @@ sudo podcast-dl-gael.rss-skip-download https://latenightlinux.com/feeds/
 
 ### Revisions
 
+**2026-12-30**
+* New build to resolve USN-9929-1
+* Deno has been updated to v2.9.10
+
 **2026-12-20**
 * New build to resolve USN-9811-1/USN-9842-1/USN-9886-1
 * Deno has been updated to v2.9.9
